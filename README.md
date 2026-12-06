@@ -31,5 +31,5 @@ To ensure clinical reliability on small medical cohorts, **Stable Decision Trees
 
 ## Prerequisites
 * Python 3.10+ (tested on Python 3.12.4)
-* **Note on `gurobipy`:** The Stable Decision Tree optimization routine inside `stable_trees/` requires a valid Gurobi Optimizer license (free academic licenses are available via [Gurobi](https://www.gurobi.com/).
-* **Note on Clinical Data:** Raw patient files (`Risultati_citochine_120Vs120_ordered.xlsx` and `cleaned_data.xlsx`) are omitted from this repository to comply with patient privacy and hospital data governance. For detailed dataset statistics, visualizations, and full results, please refer to [`docs/ending_report.pdf`](docs/ending_report.pdf).
+* **Note on `gurobipy`:** The Stable Decision Tree optimization routine inside `stable_trees/` requires a valid Gurobi Optimizer license (free academic licenses are available via [Gurobi](https://www.gurobi.com/)).
+* **Note on Clinical Data:** Raw patient files are omitted from this repository to comply with patient privacy and hospital data governance. For detailed dataset statistics, visualizations, and full results, please refer to [`docs/ending_report.pdf`](docs/ending_report.pdf).
