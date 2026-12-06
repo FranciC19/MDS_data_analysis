@@ -1,0 +1,1 @@
+numpy, pandas, scipy, openpyxl, scikit-learn, imbalanced-learn, matplotlib, seaborn, gurobipy, jupyter, ipykernel
