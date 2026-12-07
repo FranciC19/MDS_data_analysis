@@ -13,7 +13,7 @@ Developed within the **AIRC Research Program** (*"Senectus ipsa morbus est? How 
 
 **Reusable Code for Tabular Clinical Data:** These files are shared to be helpful to anyone working on similar tabular clinical/medical datasets. In particular, the repository includes an implementation, used in `02_features_selection_and_ML.ipynb` and written in the `stable_trees/` module, of the **Stable Decision Trees** methodology introduced by [1]. Even though the raw patient dataset cannot be distributed, the pipeline and stable trees code can serve as a practical starting point or reference for tabular medical data analysis.
 
-📄 **Full Documentation:** For a complete overview of the clinical context, methodology, tree visualizations, and experimental findings, please refer to the technical report in [`docs/ending_report.pdf`](docs/ending_report.pdf).
+**Documentation:** For a complete overview of the clinical context, methodology, tree visualizations, and experimental findings, please refer to the technical report in [`docs/ending_report.pdf`](docs/ending_report.pdf).
 
 ---
 
