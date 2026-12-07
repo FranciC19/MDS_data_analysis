@@ -18,4 +18,4 @@ Developed within the **AIRC Research Program** (*"Senectus ipsa morbus est? How 
 ---
 
 ## References
-[1] Dimitris Bertsimas and Vassilis Digalakis Jr. "Improving Stability in Decision Tree Models". In: *arXiv preprint arXiv:2305.17299* (2023).
+[1] Dimitris Bertsimas and Vassilis Digalakis Jr. "Improving Stability in Decision Tree Models". In: *arXiv preprint arXiv:2305.17299* (2023). Available at: https://arxiv.org/abs/2305.17299
